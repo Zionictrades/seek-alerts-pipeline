@@ -1,0 +1,18 @@
+Extract the following fields from the job alert email below and return STRICT JSON only:
+
+{
+  "company": "",
+  "role": "",
+  "location": "",
+  "salary": "",
+  "source": "",
+  "first_name": "",
+  "email": ""
+}
+
+If a field is missing, leave it as an empty string.
+
+Email text:
+{{EMAIL_TEXT}}
+
+Default source: {{DEFAULT_SOURCE}}
