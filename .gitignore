@@ -1,0 +1,8 @@
+token.json
+credentials.json
+.env
+.env.*
+token.pickle
+sheets_token.pickle
+__pycache__/
+*.pyc
